@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Amritesh Kumar - Aspiring Software Developer with expertise in Java, Web Development, and building innovative solutions.">
+    <meta name="keywords" content="Amritesh Kumar, Software Developer, Java Developer, Web Development, Portfolio">
+    <meta name="author" content="Amritesh Kumar">
+
+    <title>Amritesh Kumar | Software Developer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Page Transition -->
+    <div class="page-transition"></div>
+
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="ambient-orb"></div>
+        <div class="ambient-orb"></div>
+        <div class="ambient-orb"></div>
+    </div>
+
+    <!-- Particles Canvas -->
+    <canvas id="particles-canvas"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0;"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">AK</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="qualifications.html" class="nav-link">Qualifications</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                <span>Available for opportunities</span>
+            </div>
+
+            <h1 class="hero-title">
+                Hi, I'm <span class="highlight">Amritesh Kumar</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                An aspiring <span class="typing-text">Software Developer</span> with a solid foundation in Java and web
+                development, eager to build reliable, user-focused software.
+            </p>
+
+            <div class="hero-cta">
+                <a href="projects.html" class="btn btn-primary btn-magnetic">
+                    <span>View My Work</span>
+                    <span>→</span>
+                </a>
+                <a href="contact.html" class="btn btn-secondary btn-magnetic">
+                    <span>Get in Touch</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="section">
+        <div class="about-preview reveal">
+            <div class="about-image">
+                <div
+                    style="width: 100%; height: 350px; background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 8rem;">
+                    👨‍💻
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-badge">About Me</span>
+                <h3>Building the Future, One Line of Code at a Time</h3>
+                <p>
+                    I'm a B.Tech student at Dr. APJ Abdul Kalam Technical University with a passion for creating
+                    efficient, scalable software solutions. My journey in tech began with curiosity and has evolved into
+                    a dedicated pursuit of excellence in software development.
+                </p>
+                <p>
+                    Currently focused on Java ecosystem and web technologies, I believe in continuous learning and
+                    contributing meaningfully to forward-thinking teams. When I'm not coding, you'll find me
+                    strategizing in competitive games or staying active with badminton.
+                </p>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="1">1</div>
+                        <div class="stat-label">Published Paper</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="5">5+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="2026">2026</div>
+                        <div class="stat-label">Graduating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Preview -->
+    <section class="section">
+        <div class="section-header reveal">
+            <span class="section-badge">Skills</span>
+            <h2 class="section-title">Technical Expertise</h2>
+            <p class="section-subtitle">Technologies and tools I work with to bring ideas to life</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="card reveal">
+                <div class="card-shine"></div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--accent-primary);">💻 Programming</h4>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Core Java</span>
+                        <span class="skill-level">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item" style="margin-top: 1rem;">
+                    <div class="skill-header">
+                        <span class="skill-name">Object Oriented Programming</span>
+                        <span class="skill-level">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card reveal">
+                <div class="card-shine"></div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--accent-primary);">🌐 Web Technologies</h4>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">HTML, CSS, JavaScript</span>
+                        <span class="skill-level">75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75"></div>
+                    </div>
+                </div>
+                <div class="skill-item" style="margin-top: 1rem;">
+                    <div class="skill-header">
+                        <span class="skill-name">Servlets, JSP</span>
+                        <span class="skill-level">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card reveal">
+                <div class="card-shine"></div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--accent-primary);">🗄️ Database & Tools</h4>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">SQL / MySQL</span>
+                        <span class="skill-level">70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="70"></div>
+                    </div>
+                </div>
+                <div class="skill-item" style="margin-top: 1rem;">
+                    <div class="skill-header">
+                        <span class="skill-name">Git & GitHub</span>
+                        <span class="skill-level">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;" class="reveal">
+            <a href="qualifications.html" class="btn btn-secondary btn-magnetic">
+                View All Qualifications →
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section class="section">
+        <div class="section-header reveal">
+            <span class="section-badge">Featured</span>
+            <h2 class="section-title">Latest Project</h2>
+            <p class="section-subtitle">A glimpse into what I've been working on</p>
+        </div>
+
+        <div class="project-card reveal" style="max-width: 800px; margin: 0 auto;">
+            <div class="project-image">
+                🔄
+            </div>
+            <div class="project-content">
+                <div
+                    style="display: inline-block; padding: 4px 12px; background: rgba(0, 212, 255, 0.2); border-radius: 9999px; font-size: 0.75rem; color: var(--accent-primary); margin-bottom: 1rem;">
+                    🚧 In Development
+                </div>
+                <h3 class="project-title">Skillify: Skill Exchange Platform</h3>
+                <p class="project-description">
+                    A peer-to-peer barter-based skill exchange system where users can offer and learn skills without
+                    monetary exchange. Designed the platform flow, features, and interaction model from the ground up.
+                </p>
+                <div class="project-tags">
+                    <span class="project-tag">Java</span>
+                    <span class="project-tag">Servlets</span>
+                    <span class="project-tag">JSP</span>
+                    <span class="project-tag">MySQL</span>
+                    <span class="project-tag">JDBC</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://www.irjmets.com/paperdetail.php?paperId=77193d99e556fafa8a67b4d282cdef22"
+                        class="project-link" target="_blank">
+                        📄 Research Paper
+                    </a>
+                    <a href="projects.html" class="project-link">
+                        View Details →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section class="section">
+        <div class="section-header reveal">
+            <span class="section-badge">Beyond Code</span>
+            <h2 class="section-title">Interests & Hobbies</h2>
+        </div>
+
+        <div class="interests-container reveal">
+            <span class="interest-tag">🎮 Competitive Gaming</span>
+            <span class="interest-tag">🏸 Badminton</span>
+            <span class="interest-tag">💪 Fitness Activities</span>
+            <span class="interest-tag">🧠 Strategic Team Play</span>
+            <span class="interest-tag">📚 Continuous Learning</span>
+            <span class="interest-tag">💡 Problem Solving</span>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="text-align: center;">
+        <div class="card reveal" style="max-width: 700px; margin: 0 auto; padding: 3rem;">
+            <div class="card-shine"></div>
+            <h2 style="font-size: 2rem; margin-bottom: 1rem;">Let's Work Together</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+                I'm currently looking for opportunities to join a forward-thinking team where I can contribute and grow.
+                Let's connect!
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary btn-magnetic">
+                    Contact Me
+                </a>
+                <a href="mailto:amritesh2002.ak@gmail.com" class="btn btn-secondary btn-magnetic">
+                    📧 Email Directly
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Home</a>
+                <a href="qualifications.html" class="footer-link">Qualifications</a>
+                <a href="projects.html" class="footer-link">Projects</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="mailto:amritesh2002.ak@gmail.com" class="social-link" aria-label="Email">📧</a>
+                <a href="https://github.com/" class="social-link" aria-label="GitHub" target="_blank">💻</a>
+                <a href="https://linkedin.com/" class="social-link" aria-label="LinkedIn" target="_blank">💼</a>
+            </div>
+
+            <p class="footer-copyright">
+                © 2026 Amritesh Kumar. Built with passion and code.
+                <br>
+                <span style="opacity: 0.7; font-size: 0.75rem;">Crafted with 🤖 Google's Antigravity</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
